@@ -1,1 +1,1 @@
-# JumperVision
+# Midrange.ai
